@@ -1,0 +1,23 @@
+{
+    "name": "scrapingforge/php-web-scraper",
+    "description": "PHP web scraping tutorial examples using Guzzle and DomCrawler",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "guzzlehttp/guzzle": "^7.0",
+        "symfony/dom-crawler": "^6.0",
+        "symfony/css-selector": "^6.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ScrapingForge\\": "src/"
+        }
+    },
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "ScrapingForge",
+            "email": "support@scrapingforge.com"
+        }
+    ]
+}
